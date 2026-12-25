@@ -1,7 +1,6 @@
 class Duo < Formula
   desc "Claude Code and Codex, side-by-side in one terminal"
   homepage "https://github.com/ayush00git/duo"
-  version "0.1.0"
   license "Apache-2.0"
 
   on_macos do
