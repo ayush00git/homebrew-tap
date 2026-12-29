@@ -5,23 +5,23 @@ class Duo < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/ayush00git/duo/releases/download/v0.1.1/duo_darwin_arm64.tar.gz"
-      sha256 "cd39eeb9c8b24b3a513ac170fc06645982299d47d1d07c6a6daba0cd2243fc91"
+      url "https://github.com/ayush00git/duo/releases/download/v0.2.0/duo_darwin_arm64.tar.gz"
+      sha256 "f1b61f20d9964e73d38cb5f05f5bd63cac61d152cd6eee11e7152c1d774d9272"
     end
     on_intel do
-      url "https://github.com/ayush00git/duo/releases/download/v0.1.1/duo_darwin_amd64.tar.gz"
-      sha256 "9c29a2be69150111d2e3547d0b81633865474baa1663253f9cbe4ee0c30707f0"
+      url "https://github.com/ayush00git/duo/releases/download/v0.2.0/duo_darwin_amd64.tar.gz"
+      sha256 "c92ddb75df5170e3072d670119c4f874d78c48e1173bf04898b3abb22884e099"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ayush00git/duo/releases/download/v0.1.1/duo_linux_arm64.tar.gz"
-      sha256 "0bddf1d40fb7e07f0a7b0b3f1755810d0e3caa3a96121b7256ada9438713ea25"
+      url "https://github.com/ayush00git/duo/releases/download/v0.2.0/duo_linux_arm64.tar.gz"
+      sha256 "363e584cd7d1872803741c008f4817ae1cd23292d7daf6ce63b25c4d817f7b58"
     end
     on_intel do
-      url "https://github.com/ayush00git/duo/releases/download/v0.1.1/duo_linux_amd64.tar.gz"
-      sha256 "bea3d71ac067b695d39e5c092ae1f69647af30314a3320b45cea45c627ed7748"
+      url "https://github.com/ayush00git/duo/releases/download/v0.2.0/duo_linux_amd64.tar.gz"
+      sha256 "ccff6b6242116340571d6af142bfadf1884188f82edb214860ff9cb1145e2f40"
     end
   end
 
